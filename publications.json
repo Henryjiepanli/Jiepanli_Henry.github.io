@@ -3,13 +3,13 @@
     "id": 15,
     "title": "Holistic Facial Context-Augmented Spatio-Temporal Correlation Learning for Lip Reading",
     "paper": "",
-    "authors": "Ruoyao Xue, Jiepan Li (Euqal Contribution), Weinan Cao, Hongyan Zhang, Liangpei Zhang, Wei He",
+    "authors": "Ruoyao Xue, Jiepan Li (Equal Contribution), Weinan Cao, Hongyan Zhang, Liangpei Zhang, Wei He",
     "venue": "IEEE Transactions on Multimedia.",
     "year": "2026",
-    "status": "Uncder Revision",
+    "status": "Under Revision",
     "category": "Learning",
     "image": "",
-    "intro": " We propose Stellar, a holistic facial context-augmented network designed to disentangle informative features from visual interference and integrate them by explicitly modeling their spatio-temporal relationships.",
+    "intro": "We propose Stellar, a holistic facial context-augmented network designed to disentangle informative features from visual interference and integrate them by explicitly modeling their spatio-temporal relationships.",
     "links": [
       {
         "label": "Code",
